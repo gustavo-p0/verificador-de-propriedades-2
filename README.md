@@ -1,0 +1,3 @@
+# JAVA Verificador de propriedades 2
+
+A presente atividade consiste em testar verificadores de um grafo não direcionado sobre os seguintes conceitos/propriedades: conexo, bipartido, ter ciclo, ser bipartido completo. Para cada verificação verdadeira sua solução deverá responder com 1 e cada verificação falsa com 0. Por exemplo, a saída 1 1 1 1 significa que o grafo é conexo, é bipartido, tem ciclo e é bipartido completo.
